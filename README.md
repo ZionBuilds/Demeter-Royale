@@ -1,2 +1,121 @@
-# Demeter-Royale
-Demeter Royale is a long-term interactive world-building project developed in Fortnite Creative 1.0. It began as a Battle Royale project between me and Danks with one main goal: push the limits of the tools we had available.
+<div align="center">
+
+# **Demeter Royale**
+
+**An evolving world-building and game design project**
+
+**Designing worlds that feel like they exist.**
+
+</div>
+
+| Project snapshot |<img width="1920" height="1080" alt="Screenshot 2026-12-19 4 45 34 PM" src="https://github.com/user-attachments/assets/8b74ebfe-5ea5-4947-b6b4-4b77d26c0977" />
+ |
+|---|---|
+| **Format** | Interactive world-building and Battle Royale game design |
+| **Platform** | Fortnite Creative 1.0 |
+| **Core interests** | Environment design, visual storytelling, technical experimentation |
+| **Status** | Ongoing — environments are being remapped and refined |
+---
+
+I began Demeter Royale with Danks as a Battle Royale project, with the goal of pushing Fortnite Creative 1.0 as far as we could. Since then, it has become a long-term exploration of how game worlds can feel coherent, lived-in, and memorable.
+
+My work focuses on constructing environments and exploring how terrain, architecture, atmosphere, and visual effects can work together. The project also gives me room to develop skills in visual storytelling, cinematography, traditional art, and iterative design.
+
+---
+
+## Building a Believable World
+
+I have learned that a believable environment depends on more than detail. Its elements need to make sense together: terrain should support architecture, roads should connect buildings and settlements, and the layout of a village should suggest how people might move through and use it.
+
+That way of thinking changed the question I ask when designing:
+
+> **How do I build a place that feels like it exists?**
+
+I approach terrain, architecture, forests, villages, roads, mountains, and atmosphere as parts of one connected world—not as separate areas to decorate. I consider how the landscape affects where structures belong, how routes connect locations, and how lighting and atmosphere shape the mood of a place.
+
+---
+
+## Experimentation and Problem-Solving
+
+Creative 1.0 has limitations, so some ideas require a different approach. When a feature cannot achieve the result I want on its own, I explore whether multiple tools, components, or effects can work together to create it.
+
+I also experiment outside the main Battle Royale experience when needed. This lets me explore a technique before deciding whether it suits the larger project and is practical to include.
+---
+
+### Exploring Creative 1.0's Limits
+
+In this experiment, I explore an alternative approach to environmental construction within Creative 1.0:
+
+[Watch: Exploring Creative 1.0's construction limits](https://youtu.be/66esT3iruvE)
+
+### Creative 1.0 Water Physics
+
+[Watch: Creative 1.0 water physics](https://youtu.be/6FVN72hpo9s)
+
+My experiments have covered:
+
+- Water, terrain, and environmental effects
+- Lighting, atmosphere, and camera movement
+- Environmental construction
+- Memory and performance constraints
+
+For each experiment, I follow a repeatable process:
+
+**Experiment → Test → Evaluate → Optimize → Integrate**
+
+I begin with an effect or environment I want to create, then test how available components might achieve it. I evaluate both the result and its cost, including memory use and whether it fits the world. If an approach is promising, I refine it; if it adds too little or costs too much, I leave it out.
+
+This process has taught me that working within constraints is part of design. A successful solution needs to look right, support the experience, and work within the limits of the tools.
+
+## Demeter Royale & ZiArtist Official
+
+---
+
+### Leadership and Game Development
+
+- Co-founded and contributed to Demeter Royale for more than three years as Lead Level Designer and Content Creator, developing environments and interactive experiences within Fortnite Creative 1.0.
+- Developed architectural and environmental builds featuring structures, natural landscapes, forests, coastal settings, snowy mountain environments, and cinematic scenery.
+- Worked with Fortnite Creative 1.0's in-editor building tools and memory-budget interface.
+---
+
+### Technical Experimentation and Instructional Content
+
+- Produced instructional tutorials demonstrating environmental design techniques, including realistic water, forest environments, coastal landscapes, and snowy mountain construction.
+- Published a Tutorials & Showcases playlist containing 14 videos.
+- Created experimental development content, including "I BROKE Fortnite Creative 1.0," documenting creative experimentation within the platform.
+- Demonstrated techniques achievable through Fortnite Creative 1.0 without UEFN.
+---
+
+### Cinematic Production and Visual Media
+
+- Created cinematic environmental showcases featuring architectural composition, landscape design, lighting, atmospheric presentation, and visual storytelling.
+- Developed visual presentations of forests, coastal environments, snowy mountains, and architectural environments.
+- Designed video thumbnails and edited videos for pacing and visual branding.
+
+### Digital Publishing and Audience Engagement
+
+- Published creative-development tutorials, experiments, and visual showcases through ZiArtist | Demeter Royale Official.
+- Shared development updates through the Demeter Royale YouTube channel, which grew to 161 subscribers.
+- Received viewer requests for additional environmental design tutorials, including nature-building techniques and associated settings.
+- Received audience questions about specific visual techniques, including lighting used in environmental builds.
+- Maintained community communication through channel announcements and viewer interactions.
+
+### Tutorials & Showcases Performance
+
+| Video | Views | Likes | Comments |
+|---|---:|---:|---:|
+| Tips for Realistic Water in Fortnite Creative | 2,790 | 27 | 4 |
+| Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1,254 | 42 | 12 |
+| I BROKE Fortnite Creative 1.0 | 713 | 35 | 30 |
+| How to MASTER Realistic Coastal... | 639 | 16 | 10 |
+| First Sanctuary - Made in... | 617 | 8 | 4 |
+| Realistic Snow Mountain Tutorial... | 534 | 21 | 3 |
+
+Additional analytics for "I BROKE Fortnite Creative 1.0":
+
+- 11.8% thumbnail click-through rate.
+- 1 minute, 42 seconds average view duration.
+- Ranked second among the channel's ten most recent videos by views at the time of the screenshot.
+- Analytics period: first 101 days and 6 hours.
+
+Demeter Royale is still being remapped and refined. As it evolves, I continue developing my approach to designing spaces that feel coherent and expressive while working within the tools' constraints.
