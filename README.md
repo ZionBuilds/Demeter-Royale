@@ -1,6 +1,6 @@
 <div align="center">
 
-# **Demeter Royale**
+# ***D***emeter Royale
 
 **An evolving world-building and game design project**
 
@@ -8,31 +8,48 @@
 
 </div>
 
-| Project snapshot |<img width="1920" height="1080" alt="Screenshot 2026-12-19 4 45 34 PM" src="https://github.com/user-attachments/assets/8b74ebfe-5ea5-4947-b6b4-4b77d26c0977" />
- |
+| Project snapshot |<img width="1920" height="1080" alt="Screenshot 2026-12-19 4 45 34 PM" src="https://github.com/user-attachments/assets/8b74ebfe-5ea5-4947-b6b4-4b77d26c0977" />|
 |---|---|
 | **Format** | Interactive world-building and Battle Royale game design |
 | **Platform** | Fortnite Creative 1.0 |
 | **Core interests** | Environment design, visual storytelling, technical experimentation |
 | **Status** | Ongoing — environments are being remapped and refined |
 ---
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 5 25 11 PM" src="https://github.com/user-attachments/assets/6d8f2524-7f6e-4e4b-8d47-e4b4c9cb1f4d" />
+
+<table>
+<tr>
+<td>
 
 I began Demeter Royale with Danks as a Battle Royale project, with the goal of pushing Fortnite Creative 1.0 as far as we could. Since then, it has become a long-term exploration of how game worlds can feel coherent, lived-in, and memorable.
 
 My work focuses on constructing environments and exploring how terrain, architecture, atmosphere, and visual effects can work together. The project also gives me room to develop skills in visual storytelling, cinematography, traditional art, and iterative design.
 
+<td>
+<tr>
+<table>
+
 ---
-
 ## Building a Believable World
+<table>
+ <tr>
+  <t/d>
+   
+   I have learned that a believable environment depends on more than detail. Its elements need
+   to make sense together: terrain should support architecture, roads should connect buildings
+   and settlements, and the layout of a village should suggest how people might move through
+   and use it.
+   
+   That way of thinking changed the question I ask when designing:
 
-I have learned that a believable environment depends on more than detail. Its elements need to make sense together: terrain should support architecture, roads should connect buildings and settlements, and the layout of a village should suggest how people might move through and use it.
+   > **How do I build a place that feels like it exists?**
 
-That way of thinking changed the question I ask when designing:
+> I approach terrain, architecture, forests, villages, roads, mountains, and atmosphere as parts of one connected world—not as separate areas to decorate. I consider how the landscape affects where structures belong, how routes connect locations, and how lighting and atmosphere shape the mood of a place.
 
-> **How do I build a place that feels like it exists?**
-
-I approach terrain, architecture, forests, villages, roads, mountains, and atmosphere as parts of one connected world—not as separate areas to decorate. I consider how the landscape affects where structures belong, how routes connect locations, and how lighting and atmosphere shape the mood of a place.
-
+<img width="1366" height="768" alt="unnamed" src="https://github.com/user-attachments/assets/6346cceb-11f6-4a74-93ab-61fba3309ea9" />
+<t/d>
+ </tr>
+</table>
 ---
 
 ## Experimentation and Problem-Solving
