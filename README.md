@@ -183,10 +183,10 @@ The world includes ancient locations, temples, underground cave civilizations, a
 These locations help suggest that the world has a history beyond the player's immediate experience. Their structures and placement contribute to the impression of earlier civilizations and a landscape shaped over time.
 
 The villagers also respect Demeter, connecting the character's relationship with the island to the people who inhabit it.
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-20 12 44 52 AM" src="https://github.com/user-attachments/assets/1efa5c14-a659-4209-ab66-eba54554ffc0" />
 
 
-![Uploading Screenshot 2026-12-20 12.44.52 AM.png…]()
 
 ### An ancient utopia
 
