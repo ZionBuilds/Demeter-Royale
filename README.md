@@ -15,7 +15,7 @@
 | **Core interests** | Environment design, visual storytelling, technical experimentation |
 | **Status** | Ongoing — environments are being remapped and refined | 
 
-
+https://github.com/user-attachments/assets/9d374de8-1b85-4a08-b681-d1839d56ca96 
 ---
 <img width="1920" height="1080" alt="Screenshot 2026-12-19 5 25 11 PM" src="https://github.com/user-attachments/assets/6d8f2524-7f6e-4e4b-8d47-e4b4c9cb1f4d" />
 
