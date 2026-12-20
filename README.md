@@ -424,3 +424,5 @@ At this stage, my documented work primarily focuses on:
 - Instructional content and community engagement.
 
 **Gameplay mechanics and the broader interactive experience have not yet been fully incorporated into the current development work.**
+
+**Implementation will be after**
