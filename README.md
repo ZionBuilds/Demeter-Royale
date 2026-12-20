@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 49 58 AM" src="https://github.com/user-attachments/assets/c4191d94-c717-4adf-ace9-6fd4cc58a784" />
-Markdown
 
 <div align="center">
 
