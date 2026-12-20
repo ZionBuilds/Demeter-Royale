@@ -113,10 +113,9 @@ This process has taught me that working within constraints is part of design. A 
 - Developed visual presentations of forests, coastal environments, snowy mountains, and architectural environments.
 - Designed video thumbnails and edited videos for pacing and visual branding.
 
-| Pictures|Pictures|
+| Pictures | Pictures |
 |---|---|
-|width="1920" height="1080" alt="Screenshot 2026-12-19 10 50 00 PM" src="https://github.com/user-attachments/assets/99b7f27a-8bdd-43e6-9daa-1490c8c60706" />|<img width="1920" height="1080" alt="Screenshot 2026-12-19 10 56 50 PM" src="https://github.com/user-attachments/assets/eeeca7e5-12a6-45f4-bb6e-f1f9c2ecb404" />|
-
+| <img src="https://github.com/user-attachments/assets/99b7f27a-8bdd-43e6-9daa-1490c8c60706" alt="Screenshot 2026-12-19 10 50 00 PM" width="100%" style="border-radius: 8px;" /> | <img src="https://github.com/user-attachments/assets/eeeca7e5-12a6-45f4-bb6e-f1f9c2ecb404" alt="Screenshot 2026-12-19 10 56 50 PM" width="100%" style="border-radius: 8px;" /> |
 
 
 
