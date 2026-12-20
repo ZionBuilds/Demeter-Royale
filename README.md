@@ -1,3 +1,4 @@
+<img width="766" height="1080" alt="Screenshot 2026-12-19 10 24 11 PM" src="https://github.com/user-attachments/assets/074d6d78-e07d-48b0-84b2-150d60eca4cd" />
 <div align="center">
 
 # ***D***emeter Royale
@@ -127,7 +128,7 @@ https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b
 
 | Video | Views | Likes | Comments | Thumbnail |
 |---|---:|---:|---:|---|
-| Tips for Realistic Water in Fortnite Creative | 3176 | 33 | 4 |  |
+| Tips for Realistic Water in Fortnite Creative | 3176 | 33 | 4 |![Uploading Screenshot 2026-12-19 10.24.11 PM.png…]()|
 | Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1386 | 43 | 12 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 20 44 PM" src="https://github.com/user-attachments/assets/f6e55ec1-335e-4471-9f6c-b317ea86ddce" /> |
 | I BROKE Fortnite Creative 1.0 | 743 | 37 | 30 |<img width="1920" height="1080" alt="Screenshot 2026-12-19 9 12 35 PM" src="https://github.com/user-attachments/assets/eb5f1598-85e7-4107-987e-9c6a0ef67f30" />|
 | How to MASTER Realistic Coastal... | 663 | 16 | 10 | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a5b6ec4b-44bc-4ec3-9f74-554f45aa0f13" /> |
