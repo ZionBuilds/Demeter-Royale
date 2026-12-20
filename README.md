@@ -74,6 +74,11 @@ We initially envisioned dividing responsibilities between our creative contribut
 
 At the time, I wasn't simply interested in showcasing my own work. I wanted people to discover what we were creating together and give both of us an opportunity to share our contributions.
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 1 16 32 AM" src="https://github.com/user-attachments/assets/3035cba8-cdaa-4bd7-b0aa-5881aecf2dcf" />
+
+***Important***: *These are early development and the progress has drastically changed for more polish currently.
+Watch Here: https://youtu.be/T3MxzBdMfjs?si=vdJJlDZkJcmG_SL5 
+
 ### When the collaboration changed
 
 As time passed, however, the collaboration changed. Danks became less involved, and communication and contributions became increasingly inconsistent.
