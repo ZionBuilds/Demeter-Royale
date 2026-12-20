@@ -66,7 +66,8 @@ Demeter Royale has also become an opportunity to experiment with the limitations
 
 Demeter Royale began as a collaboration between Danks and me. We wanted to share our creations with a wider audience instead of keeping our work within our original Discord community.
 
-<!-- Failed to upload "lv_0_20261013112129 (2).mp4" -->
+
+
 
 I saw an opportunity to develop the project beyond the environment itself. I wanted to build an audience, establish a YouTube presence, share our development process, and create a community around our work.
 
