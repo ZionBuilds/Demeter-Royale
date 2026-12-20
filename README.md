@@ -65,8 +65,6 @@ Creative 1.0 has limitations, so some ideas require a different approach. When a
 
 I also experiment outside the main Battle Royale experience when needed. This lets me explore a technique before deciding whether it suits the larger project and is practical to include.
 
----
-
 ### Exploring Creative 1.0's Limits
 
 In this experiment, I explore an alternative approach to environmental construction within Creative 1.0:
