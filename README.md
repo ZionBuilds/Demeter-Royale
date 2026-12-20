@@ -27,8 +27,6 @@ I began Demeter Royale with Danks as a Battle Royale project, with the goal of p
 
 My work focuses on constructing environments and exploring how terrain, architecture, atmosphere, and visual effects can work together. The project also gives me room to develop skills in visual storytelling, cinematography, traditional art, and iterative design.
 
-https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b
-
 
 
 
@@ -114,6 +112,8 @@ This process has taught me that working within constraints is part of design. A 
 - Created cinematic environmental showcases featuring architectural composition, landscape design, lighting, atmospheric presentation, and visual storytelling.
 - Developed visual presentations of forests, coastal environments, snowy mountains, and architectural environments.
 - Designed video thumbnails and edited videos for pacing and visual branding.
+
+https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b
 
 ### Digital Publishing and Audience Engagement
 
