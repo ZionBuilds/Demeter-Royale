@@ -184,9 +184,7 @@ These locations help suggest that the world has a history beyond the player's im
 
 The villagers also respect Demeter, connecting the character's relationship with the island to the people who inhabit it.
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 44 52 AM" src="https://github.com/user-attachments/assets/1efa5c14-a659-4209-ab66-eba54554ffc0" />
-
-
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 36 48 AM" src="https://github.com/user-attachments/assets/495fb78e-e09d-410c-b888-f890f4542e0a" />
 
 ### An ancient utopia
 
@@ -197,9 +195,9 @@ I want vegetation, architecture, lighting, sound, and environmental composition 
 Rather than relying entirely on explicit exposition, I want the environment itself to contribute to how the player understands the world.
 
 The intention is for the player to feel that the world has been designed with purpose, even when every detail isn't directly explained.
-<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 36 48 AM" src="https://github.com/user-attachments/assets/495fb78e-e09d-410c-b888-f890f4542e0a" />
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 44 52 AM" src="https://github.com/user-attachments/assets/1efa5c14-a659-4209-ab66-eba54554ffc0" />
 
 ---
 
