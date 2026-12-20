@@ -10,7 +10,7 @@
 
 | Project snapshot |<img width="1920" height="1080" alt="Screenshot 2026-12-19 4 45 34 PM" src="https://github.com/user-attachments/assets/8b74ebfe-5ea5-4947-b6b4-4b77d26c0977" />|
 |---|---|
-| **Format** | Interactive world-building and Battle Royale game design |
+| **Format** | Interactive world-building and Battle Royale game design https://github.com/user-attachments/assets/9d374de8-1b85-4a08-b681-d1839d56ca96|
 | **Platform** | Fortnite Creative 1.0 |
 | **Core interests** | Environment design, visual storytelling, technical experimentation |
 | **Status** | Ongoing — environments are being remapped and refined |
