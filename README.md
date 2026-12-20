@@ -127,12 +127,13 @@ This process has taught me that working within constraints is part of design. A 
 
 | Video | Views | Likes | Comments |
 |---|---:|---:|---:|
-| Tips for Realistic Water in Fortnite Creative | 2,790 | 27 | 4 |
-| Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1,254 | 42 | 12 |
-| I BROKE Fortnite Creative 1.0 | 713 | 35 | 30 |
-| How to MASTER Realistic Coastal... | 639 | 16 | 10 |
-| First Sanctuary - Made in... | 617 | 8 | 4 |
-| Realistic Snow Mountain Tutorial... | 534 | 21 | 3 |
+| Tips for Realistic Water in Fortnite Creative | 3176 | 33 | 4 |
+| Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1,386 | 43 | 12 |
+| I BROKE Fortnite Creative 1.0 | 743 | 37 | 30 |
+| How to MASTER Realistic Coastal... | 663 | 16 | 10 |
+| First Sanctuary - Made in... | 618 | 8 | 4 |
+| Realistic Snow Mountain Tutorial... | 551 | 21 | 3 |
+|A New Level of Realism/Fortnite Cr...|539|23|16|
 
 Additional analytics for "I BROKE Fortnite Creative 1.0":
 
