@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 1 29 11 AM" src="https://github.com/user-attachments/assets/ec46e23d-8ed6-46d6-acf9-803fd0f64dcd" />
 
 <div align="center">
 
@@ -269,6 +270,12 @@ In this experiment, I explore an alternative approach to environmental construct
 
 [Watch: Creative 1.0 water physics](https://youtu.be/6FVN72hpo9s)
 
+
+### Creative 1.0 Realism Nature Experiment 
+
+https://youtu.be/7NhXsKk4UKw 
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 1 33 33 AM" src="https://github.com/user-attachments/assets/9f68362f-0615-4ccb-a84f-1ade8873f176" />
+
 My experiments have covered:
 
 - Water, terrain, and environmental effects.
@@ -290,6 +297,9 @@ I evaluate both the result and its cost, including memory usage and whether the 
 If an approach is promising, I refine it. If it adds too little or costs too much, I leave it out.
 
 This process has taught me that working within constraints is part of design. A successful solution needs to look right, support the experience, and work within the limits of the tools.
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 1 29 11 AM" src="https://github.com/user-attachments/assets/aef069da-a1a8-42d6-990d-c9b79556a920" /> 
+*Also from the Realism Nature Experiment*
 
 ---
 
