@@ -112,9 +112,11 @@ This process has taught me that working within constraints is part of design. A 
 - Created cinematic environmental showcases featuring architectural composition, landscape design, lighting, atmospheric presentation, and visual storytelling.
 - Developed visual presentations of forests, coastal environments, snowy mountains, and architectural environments.
 - Designed video thumbnails and edited videos for pacing and visual branding.
-| Pictures|___|
+
+| Pictures|Pictures|
 |---|---|
-|https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b|<img width="1920" height="1080" alt="Screenshot 2026-12-19 10 50 00 PM" src="https://github.com/user-attachments/assets/99b7f27a-8bdd-43e6-9daa-1490c8c60706" />|
+|width="1920" height="1080" alt="Screenshot 2026-12-19 10 50 00 PM" src="https://github.com/user-attachments/assets/99b7f27a-8bdd-43e6-9daa-1490c8c60706" />|<img width="1920" height="1080" alt="Screenshot 2026-12-19 10 56 50 PM" src="https://github.com/user-attachments/assets/eeeca7e5-12a6-45f4-bb6e-f1f9c2ecb404" />|
+
 
 
 
