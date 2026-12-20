@@ -174,12 +174,19 @@ Her grandmother teaches her that it is a responsibility: caring for and protecti
 This idea influences how I think about the environment. Natural landscapes, vegetation, ancient structures, and settlements should feel connected to the world's identity.
 
 ### History through environments
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 11 40 18 PM" src="https://github.com/user-attachments/assets/476d39b3-4b85-42aa-97b4-38a128a610f2" />
+
+
 
 The world includes ancient locations, temples, underground cave civilizations, and large city and village environments.
 
 These locations help suggest that the world has a history beyond the player's immediate experience. Their structures and placement contribute to the impression of earlier civilizations and a landscape shaped over time.
 
 The villagers also respect Demeter, connecting the character's relationship with the island to the people who inhabit it.
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 44 52 AM" src="https://github.com/user-attachments/assets/1efa5c14-a659-4209-ab66-eba54554ffc0" />
+
+
+![Uploading Screenshot 2026-12-20 12.44.52 AM.png…]()
 
 ### An ancient utopia
 
@@ -190,6 +197,9 @@ I want vegetation, architecture, lighting, sound, and environmental composition 
 Rather than relying entirely on explicit exposition, I want the environment itself to contribute to how the player understands the world.
 
 The intention is for the player to feel that the world has been designed with purpose, even when every detail isn't directly explained.
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 36 48 AM" src="https://github.com/user-attachments/assets/495fb78e-e09d-410c-b888-f890f4542e0a" />
+
+
 
 ---
 
