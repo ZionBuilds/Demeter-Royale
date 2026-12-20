@@ -125,15 +125,15 @@ https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b
 
 ### Tutorials & Showcases Performance
 
-| Video | Views | Likes | Comments |
-|---|---:|---:|---:|
-| Tips for Realistic Water in Fortnite Creative | 3176 | 33 | 4 |
-| Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1,386 | 43 | 12 |
-| I BROKE Fortnite Creative 1.0 | 743 | 37 | 30 |
-| How to MASTER Realistic Coastal... | 663 | 16 | 10 |
-| First Sanctuary - Made in... | 618 | 8 | 4 |
-| Realistic Snow Mountain Tutorial... | 551 | 21 | 3 |
-|A New Level of Realism/Fortnite Cr...|539|23|16|
+| Video | Views | Likes | Comments | Thumbnail |
+|---|---:|---:|---:|---|
+| Tips for Realistic Water in Fortnite Creative | 3176 | 33 | 4 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 16 47 PM" src="https://github.com/user-attachments/assets/ab6c7e9f-7efe-4b23-b996-f833f6879bdb" /> |
+| Fortnite Creative 1.0 Realistic Forest Build (No UEFN) | 1386 | 43 | 12 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 20 44 PM" src="https://github.com/user-attachments/assets/f6e55ec1-335e-4471-9f6c-b317ea86ddce" /> |
+| I BROKE Fortnite Creative 1.0 | 743 | 37 | 30 | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/68c76173-af94-483d-a3bc-85fa3b6281c0" /> |
+| How to MASTER Realistic Coastal... | 663 | 16 | 10 | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a5b6ec4b-44bc-4ec3-9f74-554f45aa0f13" /> |
+| First Sanctuary - Made in... | 618 | 8 | 4 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 16 47 PM" src="https://github.com/user-attachments/assets/ce97443b-4d62-4c50-9116-0fa8e9fa0ba7" /> |
+| Realistic Snow Mountain Tutorial... | 551 | 21 | 3 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 26 59 PM" src="https://github.com/user-attachments/assets/f299514a-6ce1-440c-b96b-feb30811bed2" /> |
+| A New Level of Realism/Fortnite Cr... | 539 | 23 | 16 | <img width="1920" height="1080" alt="Screenshot 2026-12-19 9 23 24 PM" src="https://github.com/user-attachments/assets/a1682c22-5614-472b-a2a7-198a2e03a71e" /> |
 
 Additional analytics for "I BROKE Fortnite Creative 1.0":
 
