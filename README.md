@@ -1,4 +1,3 @@
-<img width="766" height="1080" alt="Screenshot 2026-12-19 10 24 11 PM" src="https://github.com/user-attachments/assets/074d6d78-e07d-48b0-84b2-150d60eca4cd" />
 <div align="center">
 
 # ***D***emeter Royale
