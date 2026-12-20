@@ -64,6 +64,7 @@ https://github.com/user-attachments/assets/1673d168-29ec-4c03-bf71-d7f15c28913b
 Creative 1.0 has limitations, so some ideas require a different approach. When a feature cannot achieve the result I want on its own, I explore whether multiple tools, components, or effects can work together to create it.
 
 I also experiment outside the main Battle Royale experience when needed. This lets me explore a technique before deciding whether it suits the larger project and is practical to include.
+
 ---
 
 ### Exploring Creative 1.0's Limits
