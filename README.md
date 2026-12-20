@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 49 58 AM" src="https://github.com/user-attachments/assets/c4191d94-c717-4adf-ace9-6fd4cc58a784" />
 Markdown
 
 <div align="center">
@@ -258,6 +259,7 @@ In this experiment, I explore an alternative approach to environmental construct
 <img width="100%" alt="Creative 1.0 construction experiment" src="https://github.com/user-attachments/assets/8103af13-409a-4751-a2b2-d289485a8867" />
 
 ### Creative 1.0 Water Physics
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 12 49 58 AM" src="https://github.com/user-attachments/assets/1cdbd2c0-f3f6-44c5-b277-dd62ef047664" />
 
 [Watch: Creative 1.0 water physics](https://youtu.be/6FVN72hpo9s)
 
