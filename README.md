@@ -68,6 +68,8 @@ I also experiment outside the main Battle Royale experience when needed. This le
 In this experiment, I explore an alternative approach to environmental construction within Creative 1.0:
 
 [Watch: Exploring Creative 1.0's construction limits](https://youtu.be/66esT3iruvE)
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 9 12 35 PM" src="https://github.com/user-attachments/assets/8103af13-409a-4751-a2b2-d289485a8867" />
+
 
 ### Creative 1.0 Water Physics
 
